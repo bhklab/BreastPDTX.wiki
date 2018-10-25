@@ -115,6 +115,8 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
      * Store the high-coverage SNV and indels VCFs (compressed) in separate SNP and INDEL directories, respectively
      * Store the low-coverage samples in the DISCARD directory
 
+&nbsp;&nbsp;&nbsp;&nbsp;[**SUMMARY STATISTICS: NUMBER OF VARIANTS**](https://github.com/bhklab/BreastPDTX/blob/Jenny-initial-pipeline/summary_stats.xlsx)
+
 **8. Compare results between pipelines**
 
 &nbsp;&nbsp;&nbsp;&nbsp;[`intersect_variant.sh`](https://github.com/bhklab/BreastPDTX/blob/Jenny-initial-pipeline/intersect_variants.sh)

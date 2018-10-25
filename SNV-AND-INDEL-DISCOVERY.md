@@ -1,0 +1,114 @@
+# SNV AND INDEL DISCOVERY
+
+Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved intra-tumor heterogeneity to screen anticancer compounds. _Cell._ **167**(1):260-274.
+   * [Manuscript](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5037319/)
+   * [Dataset](https://www.ebi.ac.uk/ega/datasets/EGAD00001002685)
+
+## 1. Objectives
+   * Create and standardize a computational pipeline for SNV and indel discovery for breast cancer PDTX and PDTC whole-exome sequencing (WES) data (`COMPLETE`)
+   * Confirm variants called by authors' pipeline (`IN PROGRESS`)
+   * Corroborate authors' findings that PDTX and PDTC represent their originating tumors by comparing allelic fractions (`IN PROGRESS`)
+   * Biomarker discovery with machine learning (`UPCOMING`)
+<br><br>
+
+## 2. Materials and Methods
+   * **Primary and metastatic tumor WES with matched normals, _N_=19**
+   * **Raw BAM files from EGA:** `/mnt/work1/users/bhklab/Data/Breast_Cancer_PDTX`
+   * **Reference genome:** `/mnt/work1/users/bhklab/Users/jenny/BREAST_CANCER_PDTX_REFERENCE_GENOME/BREAST_CANCER_PDTX.fa`
+     * Concatenation of UCSC [hg19](http://hgdownload.cse.ucsc.edu/goldenPath/hg19/chromosomes/) and [mm10](http://hgdownload.cse.ucsc.edu/goldenPath/mm10/chromosomes/) reference genomes, as per [Callari _et al._ (2018)](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4414-y)
+   * **Intervals:** `/mnt/work1/users/bhklab/Users/jenny/INTERVALS/autox.bed`
+     *  Subset of [Nextera Rapid Capture Exome Unique Intervals File](https://support.illumina.com/downloads/nextera_rapid_capture_exome_unique_intervals_file.html) containing autosomes and chromosome X
+     * WES platform as stated in manuscript; target intervals as per [original pipeline](https://figshare.com/articles/Bruna_et_al_A_biobank_of_breast_cancer_explants_with_preserved_intra-tumor_heterogeneity_to_screen_anticancer_compounds_Cell_2016/2069274) (under `SCRIPTS_SNVsPipeline`, `annotateVariants.R`)
+
+   * **Tools**
+     * Bash, v4.1.2(1)-release
+     * BEDTools, v2.23.0
+     * Genome Analysis Toolkit, v3.6 and above
+     * Oncotator, v1.5.3.0 and above
+     * R, v3.2.2
+     * Tabix, v0.2.6
+     * [VCF_Parser](https://github.com/moonso/vcf_parser)
+     * VCFTools, v0.1.12
+<br><br>
+
+## 3. Computational Pipeline
+
+&nbsp;&nbsp;&nbsp;&nbsp;It is recommended that you read through this entire section before implementing the pipeline
+
+&nbsp;&nbsp;&nbsp;&nbsp;[**OVERALL WORKFLOW**](https://drive.google.com/file/d/1hby8VSfkaM44ielOZ63gv13aFkidw0Gh/view?usp=sharing)
+<br><br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;First, create the [required directories](https://docs.google.com/document/d/10bqm2DxDDBjVQTBH6X9WLTzd67f-kVW5xb9jNoQK0nI/edit?usp=sharing)
+
+
+### **1. Evaluate sequencing coverage depth**
+
+&nbsp;&nbsp;&nbsp;&nbsp;[`coverage.sh`](https://github.com/jenliketen/BREAST_CANCER_PDTX/blob/test/coverage.sh)
+
+&nbsp;&nbsp;&nbsp;&nbsp;[Coverage statistics](https://github.com/jenliketen/BREAST_CANCER_PDTX/blob/test/coverage_summary.xlsx) for the selected BAM files, marked up as filtering criteria for later:
+
+   * If the depth of a sample is less than 20X, it is highlighted in red. For these samples, a manual check was performed to see whether they have replicates that are larger than 20X and they are documented as such
+   * Samples whose depth is greater than 20X are highlighted in green
+   * Additionally, for models whose normal sample has a below 20X depth and without replicates (ie. `STG143` and `VHIO093`), they are treated as tumor-only models and are not included in SNV analysis, even if the tumor and PDTX samples pass the depth filter
+
+
+
+### **2. Index BAM files**
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Read this first:**
+   * This only needs to be run once. I have already completed this step, so for subsequent runs of the pipeline this will not need to be implemented
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;[`index.sh`](https://github.com/jenliketen/BREAST_CANCER_PDTX/blob/test/index.sh)
+
+
+
+### **3. Call variants**
+
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;[`variant_calling.sh`](https://github.com/jenliketen/BREAST_CANCER_PDTX/blob/test/variant_calling.sh)
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Notes:**
+
+   * Some models have only 1 normal sample while others (`STG139` and `STG335`) have multiple/replicated normal samples. For now these are put in separate directories to facilitate processing of somatic mutations
+
+
+### **4. Subset somatic variants**
+
+
+   
+&nbsp;&nbsp;&nbsp;&nbsp;[`subset_somatic_variants.sh`](https://github.com/jenliketen/BREAST_CANCER_PDTX/blob/test/subset_somatic_variants.sh)
+
+
+### **5. Filter and select high-quality reads**
+
+
+    
+&nbsp;&nbsp;&nbsp;&nbsp;[`quality_filter_select.sh`](https://github.com/jenliketen/BREAST_CANCER_PDTX/blob/test/quality_filter_select.sh)
+
+
+### **6. Annotate variants (model-wide)**
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Read this first:**
+   * Make sure you have installed [VCF_Parser](https://github.com/moonso/vcf_parser) before running this step
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;[`merge.sh`](https://github.com/jenliketen/BREAST_CANCER_PDTX/blob/test/merge.sh)
+
+&nbsp;&nbsp;&nbsp;&nbsp;[`annotate.sh`](https://github.com/jenliketen/BREAST_CANCER_PDTX/blob/test/annotate.sh)
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Notes:**
+
+  * When samples are merged across the same model, some variants appear multi-allelic (ie. different alternative alleles called in different samples at the same locus, despite the same model). Oncotator cannot parse these variants and they were split into "biallelic" variants at the same position, although there are [problems](https://gatkforums.broadinstitute.org/gatk/discussion/3148/how-to-deal-with-multiallelic-sites-in-the-vcf) associated with this
+   * There is a new tool called Funcotator (documentation [here](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.0.8.1/org_broadinstitute_hellbender_tools_funcotator_Funcotator.php)) that handles multi-allelic variants. This is a beta tool but we are interested in checking it out
+
+
+
+
+### **7. Select high-coverage samples; I'm still tweaking this part of the Wiki to make it more intuitive!!**
+
+   * Manually filter out samples whose depth is less than 20X, according to the coverage statistics
+     * Store the high-coverage SNV and indels VCFs (compressed) in separate SNP and INDEL directories, respectively
+     * Store the low-coverage samples in the DISCARD directory

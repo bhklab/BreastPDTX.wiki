@@ -40,7 +40,7 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 &nbsp;&nbsp;&nbsp;&nbsp;[**OVERALL WORKFLOW**](https://drive.google.com/file/d/1hby8VSfkaM44ielOZ63gv13aFkidw0Gh/view?usp=sharing)
 <br><br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;First, create the [required directories](https://docs.google.com/document/d/10bqm2DxDDBjVQTBH6X9WLTzd67f-kVW5xb9jNoQK0nI/edit?usp=sharing)
+&nbsp;&nbsp;&nbsp;&nbsp;First, create the [required directories and files](https://docs.google.com/document/d/10bqm2DxDDBjVQTBH6X9WLTzd67f-kVW5xb9jNoQK0nI/edit?usp=sharing)
 
 
 **1. Evaluate sequencing coverage depth**
@@ -114,3 +114,18 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
    * Manually filter out samples whose depth is less than 20X, according to the coverage statistics
      * Store the high-coverage SNV and indels VCFs (compressed) in separate SNP and INDEL directories, respectively
      * Store the low-coverage samples in the DISCARD directory
+
+**8. Compare results between pipelines**
+
+&nbsp;&nbsp;&nbsp;&nbsp;[`intersect_variant.sh`](https://github.com/bhklab/BreastPDTX/blob/Jenny-initial-pipeline/intersect_variants.sh)
+
+&nbsp;&nbsp;&nbsp;&nbsp;[`intersect_variant.R`](https://github.com/bhklab/BreastPDTX/blob/Jenny-initial-pipeline/intersect_variants.R)
+
+&nbsp;&nbsp;&nbsp;&nbsp;[Results](https://github.com/bhklab/BreastPDTX/blob/Jenny-initial-pipeline/compare_between_pipelines.xlsx)
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Notes:**
+  
+   * The shell script subsets the intersection using my pipeline, while the R script subsets it using the authors' pipeline
+   
+    Status update:
+    We are in the process of identifying the causes of major discrepancies found between the pipelines for indels

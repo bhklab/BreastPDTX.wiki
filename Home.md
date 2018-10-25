@@ -42,6 +42,7 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 
 &nbsp;&nbsp;&nbsp;&nbsp;First, create the [required directories and files](https://docs.google.com/document/d/10bqm2DxDDBjVQTBH6X9WLTzd67f-kVW5xb9jNoQK0nI/edit?usp=sharing)
 
+&nbsp;&nbsp;&nbsp;&nbsp;Please refer to this [spreadsheet](https://github.com/bhklab/BreastPDTX/blob/Jenny-initial-pipeline/file_stats.xlsx) summarizing the total number of files after each step to verify that the correct files are processed
 
 **1. Evaluate sequencing coverage depth**
 
@@ -115,7 +116,10 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
      * Store the high-coverage SNV and indels VCFs (compressed) in separate SNP and INDEL directories, respectively
      * Store the low-coverage samples in the DISCARD directory
 
-&nbsp;&nbsp;&nbsp;&nbsp;[**SUMMARY STATISTICS: NUMBER OF VARIANTS**](https://github.com/bhklab/BreastPDTX/blob/Jenny-initial-pipeline/summary_stats.xlsx)
+**!!!IMPORTANT!!!**
+
+   * If you have not already done so, please check the [spreadsheet](https://github.com/bhklab/BreastPDTX/blob/Jenny-initial-pipeline/file_stats.xlsx) to confirm the correct number of files in each directory
+   * [**SUMMARY STATISTICS: NUMBER OF VARIANTS**](https://github.com/bhklab/BreastPDTX/blob/Jenny-initial-pipeline/summary_stats.xlsx)
 
 **8. Compare results between pipelines**
 

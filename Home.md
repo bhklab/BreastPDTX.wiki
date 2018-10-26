@@ -35,14 +35,13 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 
 ### 1. SNV and Indel Discovery
 
-&nbsp;&nbsp;&nbsp;&nbsp;It is recommended that you read through this entire section before implementing the pipeline
+   * It is recommended that you read through this entire section before implementing the pipeline
 
-&nbsp;&nbsp;&nbsp;&nbsp;[**OVERALL WORKFLOW**](https://drive.google.com/file/d/1hby8VSfkaM44ielOZ63gv13aFkidw0Gh/view?usp=sharing)
-<br><br>
+     * [**OVERALL WORKFLOW**](https://drive.google.com/file/d/1hby8VSfkaM44ielOZ63gv13aFkidw0Gh/view?usp=sharing)
 
-&nbsp;&nbsp;&nbsp;&nbsp;First, create the [required directories and files](https://docs.google.com/document/d/10bqm2DxDDBjVQTBH6X9WLTzd67f-kVW5xb9jNoQK0nI/edit?usp=sharing)
+     * First, create the [required directories and files](https://docs.google.com/document/d/10bqm2DxDDBjVQTBH6X9WLTzd67f-kVW5xb9jNoQK0nI/edit?usp=sharing). The pipeline steps are to be run in series afterwards
 
-&nbsp;&nbsp;&nbsp;&nbsp;Please refer to this [spreadsheet](https://github.com/bhklab/BreastPDTX/blob/Jenny-initial-pipeline/file_stats.xlsx) summarizing the total number of files after each step to verify that the correct files are processed
+     * Please refer to this [spreadsheet](https://github.com/bhklab/BreastPDTX/blob/Jenny-initial-pipeline/file_stats.xlsx) summarizing the total number of files after each step to verify that the correct files are processed
 
 **1. Evaluate sequencing coverage depth**
 

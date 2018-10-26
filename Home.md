@@ -5,7 +5,7 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
    * [Dataset](https://www.ebi.ac.uk/ega/datasets/EGAD00001002685)
 
 ## 1. Objectives
-   * Create and standardize a computational pipeline for SNV and indel discovery for breast cancer PDTX and PDTC whole-exome sequencing (WES) data (`COMPLETE`)
+   * Create and standardize a computational pipeline for SNV and indel discovery for breast cancer PDTX and PDTC whole-exome sequencing (WES) data and store variants as PSet objects on [PharmacoGx](https://bioconductor.org/packages/release/bioc/html/PharmacoGx.html) (`COMPLETE`)
    * Confirm variants called by authors' pipeline [`IN PROGRESS`]
    * Corroborate authors' findings that PDTX and PDTC represent their originating tumors by comparing allelic fractions (`IN PROGRESS`)
    * Biomarker discovery with machine learning (`UPCOMING`)
@@ -137,3 +137,10 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
    
     Status update:
     We are in the process of identifying the causes of major discrepancies found between the pipelines for indels
+
+**9. Save as PSet object**
+
+&nbsp;&nbsp;&nbsp;&nbsp;`code.R`
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Notes:**
+   * Contents (compressed VCF files of individual samples) of SNP and INDEL directories readily stored as PSet objects on PharmacoGx

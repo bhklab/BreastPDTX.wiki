@@ -6,7 +6,7 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 
 ## 1. Objectives
    * Create and standardize a computational pipeline for SNV and indel discovery for breast cancer PDTX and PDTC whole-exome sequencing (WES) data (`COMPLETE`)
-   * Confirm variants called by authors' pipeline (`IN PROGRESS`)
+   * Confirm variants called by authors' pipeline [`IN PROGRESS`]
    * Corroborate authors' findings that PDTX and PDTC represent their originating tumors by comparing allelic fractions (`IN PROGRESS`)
    * Biomarker discovery with machine learning (`UPCOMING`)
 <br><br>
@@ -109,11 +109,14 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 
 
 
-**7. Select high-coverage samples; I'm still tweaking this part of the Wiki to make it more intuitive!!**
+**7. Select high-coverage samples**
 
    * Manually filter out samples whose depth is less than 20X, according to the coverage statistics
      * Store the high-coverage SNV and indels VCFs (compressed) in separate SNP and INDEL directories, respectively
+       * SNP directory: `/mnt/work1/users/bhklab/Users/jenny/somatic_mutations/SNP`
+       * INDEL directory: `/mnt/work1/users/bhklab/Users/jenny/somatic_mutations/INDEL`
      * Store the low-coverage samples in the DISCARD directory
+       * DISCARD directory: `/mnt/work1/users/bhklab/Users/jenny/somatic_mutations/DISCARD`
 
 **!!!IMPORTANT!!!**
 

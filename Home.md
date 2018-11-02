@@ -5,10 +5,14 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
    * [Dataset](https://www.ebi.ac.uk/ega/datasets/EGAD00001002685)
 
 ## 1. Objectives
-   * Create and standardize a computational pipeline for SNV and indel discovery for breast cancer PDTX and PDTC whole-exome sequencing (WES) data and store variants as PSet objects on [PharmacoGx](https://bioconductor.org/packages/release/bioc/html/PharmacoGx.html) (`COMPLETE`)
-   * Confirm variants called by authors' pipeline [`IN PROGRESS`]
-   * Corroborate authors' findings that PDTX and PDTC represent their originating tumors by comparing allelic fractions (`IN PROGRESS`)
-   * Biomarker discovery with machine learning (`UPCOMING`)
+   * Create and standardize a computational pipeline for breast cancer PDTX data on BCaPE store as PSet objects on [PharmacoGx](https://bioconductor.org/packages/release/bioc/html/PharmacoGx.html) once results are confirmed
+     * SNV and indel by whole-exome sequencing (WES) `COMPLETE`
+     * RNA expression by microarray `IN PROGRESS`
+     * Copy number variation by shallow whole-genome sequencing (sWGS) `UPCOMING`
+     * Methylation by reduced representation bisulfite sequencing (RRBS) `UPCOMING`
+     * Drug response `UPCOMING`
+   * Corroborate authors' findings that PDTX and PDTC represent their originating tumors by reproducing Figure 2B `IN PROGRESS`
+   * Biomarker discovery with machine learning `UPCOMING`
 <br><br>
 
 ## 2. Materials and Methods
@@ -31,7 +35,25 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
      * VCFTools, v0.1.12
 <br><br>
 
-## 3. Computational Pipeline
+## 3. Sample Nomenclature and Organization
+   * Each sample ID contains 2 fields: a `PATIENT` field and a `TYPE` field; the two fields are separated by a dash (`-`), so a sample ID looks like `PATIENT-TYPE`
+
+   * The general structure of `TYPE` follows the format `A0C0`, where
+
+     * A: Type of sample (N = normal; T = tumor; X = xenograft)
+
+     * 0: If the sample is a xenograft, number of passage (starting with zero)
+
+     * C: Presence of C indicates PDTC
+
+     * 0: Number of days of culture
+
+     * Any R, R1 in the name indicates a replicate; however, from sample nomenclature alone we cannot differentiate between biological and technical replicates (`we are currently in correspondence with the authors to solve this issue)
+
+   * See the summary [here](https://github.com/bhklab/BreastPDTX/blob/master/PDTX_structure.xlsx). You will find information on each sample's model, type, and PDTX/PDTC passage. You can also generate this file yourself by running [`PDTX_structure.R`](https://github.com/bhklab/BreastPDTX/blob/master/PDTX_structure.R)
+<br><br>
+
+## 4. Computational Pipeline
 
 ### 1. SNV and Indel Discovery
 
@@ -120,7 +142,7 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 
 **!!!IMPORTANT!!!**
 
-   * If you have not already done so, please check the [spreadsheet](https://github.com/bhklab/BreastPDTX/blob/Jenny-initial-pipeline/file_stats.xlsx) to confirm the correct number of files in each directory
+   * If you have not already done so, please check this [spreadsheet](https://github.com/bhklab/BreastPDTX/blob/Jenny-initial-pipeline/file_stats.xlsx) to confirm the correct number of files in each directory
    * [**SUMMARY STATISTICS: NUMBER OF VARIANTS**](https://github.com/bhklab/BreastPDTX/blob/Jenny-initial-pipeline/summary_stats.xlsx)
 
 **8. Compare results between pipelines**

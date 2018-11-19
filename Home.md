@@ -63,13 +63,13 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 
      * First, create the [required directories and files](https://docs.google.com/document/d/10bqm2DxDDBjVQTBH6X9WLTzd67f-kVW5xb9jNoQK0nI/edit?usp=sharing). The pipeline steps are to be run in series afterwards
 
-     * Please refer to this [spreadsheet](https://github.com/bhklab/BreastPDTX/blob/Jenny-initial-pipeline/file_stats.xlsx) summarizing the total number of files after each step to verify that the correct files are processed
+     * Please refer to this [spreadsheet](https://github.com/bhklab/BreastPDTX/blob/master/file_stats.xlsx) summarizing the total number of files after each step to verify that the correct files are processed
 
 **1. Evaluate sequencing coverage depth**
 
-&nbsp;&nbsp;&nbsp;&nbsp;[`coverage.sh`](https://github.com/jenliketen/BREAST_CANCER_PDTX/blob/test/coverage.sh)
+&nbsp;&nbsp;&nbsp;&nbsp;[`coverage.sh`](https://github.com/bhklab/BreastPDTX/blob/master/coverage.sh)
 
-&nbsp;&nbsp;&nbsp;&nbsp;[Coverage statistics](https://github.com/jenliketen/BREAST_CANCER_PDTX/blob/test/coverage_summary.xlsx) for the selected BAM files, marked up as filtering criteria for later:
+&nbsp;&nbsp;&nbsp;&nbsp;[Coverage statistics](https://github.com/bhklab/BreastPDTX/blob/master/coverage_summary.xlsx) for the selected BAM files, marked up as filtering criteria for later:
 
    * If the depth of a sample is less than 20X, it is highlighted in red. For these samples, a manual check was performed to see whether they have replicates that are larger than 20X and they are documented as such
    * Samples whose depth is greater than 20X are highlighted in green
@@ -83,7 +83,7 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
    * This only needs to be run once. I have already completed this step, so for subsequent runs of the pipeline this will not need to be implemented
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;[`index.sh`](https://github.com/jenliketen/BREAST_CANCER_PDTX/blob/test/index.sh)
+&nbsp;&nbsp;&nbsp;&nbsp;[`index.sh`](https://github.com/bhklab/BreastPDTX/blob/master/index.sh)
 
 
 
@@ -91,7 +91,7 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;[`variant_calling.sh`](https://github.com/jenliketen/BREAST_CANCER_PDTX/blob/test/variant_calling.sh)
+&nbsp;&nbsp;&nbsp;&nbsp;[`variant_calling.sh`](https://github.com/bhklab/BreastPDTX/blob/master/variant_calling.sh)
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Notes:**
 
@@ -102,14 +102,14 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 
 
    
-&nbsp;&nbsp;&nbsp;&nbsp;[`subset_somatic_variants.sh`](https://github.com/jenliketen/BREAST_CANCER_PDTX/blob/test/subset_somatic_variants.sh)
+&nbsp;&nbsp;&nbsp;&nbsp;[`subset_somatic_variants.sh`](https://github.com/bhklab/BreastPDTX/blob/master/subset_somatic_variants.sh)
 
 
 **5. Filter and select high-quality reads**
 
 
     
-&nbsp;&nbsp;&nbsp;&nbsp;[`quality_filter_select.sh`](https://github.com/jenliketen/BREAST_CANCER_PDTX/blob/test/quality_filter_select.sh)
+&nbsp;&nbsp;&nbsp;&nbsp;[`quality_filter_select.sh`](https://github.com/bhklab/BreastPDTX/blob/master/quality_filter_select.sh)
 
 
 **6. Annotate variants (model-wide)**
@@ -119,9 +119,9 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
    * Make sure you have installed [VCF_Parser](https://github.com/moonso/vcf_parser) before running this step
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;[`merge.sh`](https://github.com/jenliketen/BREAST_CANCER_PDTX/blob/test/merge.sh)
+&nbsp;&nbsp;&nbsp;&nbsp;[`merge.sh`](https://github.com/bhklab/BreastPDTX/blob/master/merge.sh)
 
-&nbsp;&nbsp;&nbsp;&nbsp;[`annotate.sh`](https://github.com/jenliketen/BREAST_CANCER_PDTX/blob/test/annotate.sh)
+&nbsp;&nbsp;&nbsp;&nbsp;[`annotate.sh`](https://github.com/bhklab/BreastPDTX/blob/master/annotate.sh)
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Notes:**
 
@@ -142,16 +142,16 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 
 **!!!IMPORTANT!!!**
 
-   * If you have not already done so, please check this [spreadsheet](https://github.com/bhklab/BreastPDTX/blob/Jenny-initial-pipeline/file_stats.xlsx) to confirm the correct number of files in each directory
-   * [**SUMMARY STATISTICS: NUMBER OF VARIANTS**](https://github.com/bhklab/BreastPDTX/blob/Jenny-initial-pipeline/summary_stats.xlsx)
+   * If you have not already done so, please check this [spreadsheet](https://github.com/bhklab/BreastPDTX/blob/master/file_stats.xlsx) to confirm the correct number of files in each directory
+   * [**SUMMARY STATISTICS: NUMBER OF VARIANTS**](https://github.com/bhklab/BreastPDTX/blob/master/summary_stats.xlsx)
 
 **8. Compare results between pipelines**
 
-&nbsp;&nbsp;&nbsp;&nbsp;[`intersect_variant.sh`](https://github.com/bhklab/BreastPDTX/blob/Jenny-initial-pipeline/intersect_variants.sh)
+&nbsp;&nbsp;&nbsp;&nbsp;[`intersect_variant.sh`](https://github.com/bhklab/BreastPDTX/blob/master/intersect_variants.sh)
 
-&nbsp;&nbsp;&nbsp;&nbsp;[`intersect_variant.R`](https://github.com/bhklab/BreastPDTX/blob/Jenny-initial-pipeline/intersect_variants.R)
+&nbsp;&nbsp;&nbsp;&nbsp;[`intersect_variant.R`](https://github.com/bhklab/BreastPDTX/blob/master/intersect_variants.R)
 
-&nbsp;&nbsp;&nbsp;&nbsp;[Results](https://github.com/bhklab/BreastPDTX/blob/Jenny-initial-pipeline/compare_between_pipelines.xlsx)
+&nbsp;&nbsp;&nbsp;&nbsp;[Results](https://github.com/bhklab/BreastPDTX/blob/master/compare_between_pipelines.xlsx)
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Notes:**
   

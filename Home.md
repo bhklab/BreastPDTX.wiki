@@ -166,3 +166,6 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Notes:**
    * Contents (compressed VCF files of individual samples) of SNP and INDEL directories readily stored as PSet objects on PharmacoGx
+<br><br>
+
+### 2. RNA Expression

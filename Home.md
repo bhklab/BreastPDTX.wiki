@@ -51,6 +51,8 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 
      * Any R, R1 in the name indicates a replicate; however, from sample nomenclature alone we cannot differentiate between biological and technical replicates (`we are currently in correspondence with the authors to solve this issue`)
 
+   * For example, `STG139M-X5R1C7` means `patient STG139M, passage 7 of cells derived from the 5th passage of the PDTX (and presumably 1st replicate - waiting on confirmation)`
+
    * See the summary [here](https://github.com/bhklab/BreastPDTX/blob/master/PDTX_structure.xlsx). You will find information on each sample's model, type, and PDTX/PDTC passage. You can also generate this file yourself by running [`PDTX_structure.R`](https://github.com/bhklab/BreastPDTX/blob/master/PDTX_structure.R)
 <br><br>
 

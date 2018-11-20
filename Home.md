@@ -34,6 +34,7 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
      * Tabix, v0.2.6
      * [VCF_Parser](https://github.com/moonso/vcf_parser)
      * VCFTools, v0.1.12
+     * **IMPORTANT:** If a tool version is not specified with "and above," it is suggested that you stick to the listed versions, as the later ones have not yet been tested
 <br><br>
 
 ## 3. Sample Nomenclature and Organization

@@ -72,7 +72,7 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 
 &nbsp;&nbsp;&nbsp;&nbsp;[`coverage.sh`](https://github.com/bhklab/BreastPDTX/blob/master/coverage.sh)
 
-&nbsp;&nbsp;&nbsp;&nbsp;[Coverage statistics](https://github.com/bhklab/BreastPDTX/blob/master/coverage_summary.xlsx) for the selected BAM files, marked up as filtering criteria for later:
+&nbsp;&nbsp;&nbsp;&nbsp;[Coverage statistics](https://github.com/bhklab/BreastPDTX/blob/master/coverage_summary.xlsx) for the selected BAM files, marked up as filtering criteria for Step 7 later:
 
    * If the depth of a sample is less than 20X, it is highlighted in red. For these samples, a manual check was performed to see whether they have replicates that are larger than 20X and they are documented as such
    * Samples whose depth is greater than 20X are highlighted in green

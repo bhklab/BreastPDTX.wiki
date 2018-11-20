@@ -76,7 +76,7 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 
    * If the depth of a sample is less than 20X, it is highlighted in red. For these samples, a manual check was performed to see whether they have replicates that are larger than 20X and they are documented as such
    * Samples whose depth is greater than 20X are highlighted in green
-   * Additionally, for models whose normal sample has a below 20X depth and without replicates (ie. `STG143` and `VHIO093`), they are treated as tumor-only models and are not included in SNV analysis, even if the tumor and PDTX samples pass the depth filter
+   * Additionally, for models whose normal sample has a below 20X depth and without replicates (_ie_. `STG143` and `VHIO093`), they are treated as tumor-only models and__ are not included in SNV analysis, even if the tumor and PDTX samples pass the depth filter
 
 
 
@@ -128,7 +128,7 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Notes:**
 
-  * When samples are merged across the same model, some variants appear multi-allelic (ie. different alternative alleles called in different samples at the same locus, despite the same model). Oncotator cannot parse these variants and they were split into "biallelic" variants at the same position, although there are [problems](https://gatkforums.broadinstitute.org/gatk/discussion/3148/how-to-deal-with-multiallelic-sites-in-the-vcf) associated with this
+  * When samples are merged across the same model, some variants appear multi-allelic (_ie_. different alternative alleles called in different samples at the same locus, despite the same model). Oncotator cannot parse these variants and they were split into "biallelic" variants at the same position, although there are [problems](https://gatkforums.broadinstitute.org/gatk/discussion/3148/how-to-deal-with-multiallelic-sites-in-the-vcf) associated with this
    * There is a new tool called Funcotator (documentation [here](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.0.8.1/org_broadinstitute_hellbender_tools_funcotator_Funcotator.php)) that handles multi-allelic variants. This is a beta tool but we are in the process of testing it out and updating the shell script accordingly
 
 

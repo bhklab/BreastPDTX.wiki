@@ -5,7 +5,8 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
    * [Dataset](https://www.ebi.ac.uk/ega/datasets/EGAD00001002685)
 
 ## 1. Objectives
-   * Create and standardize a computational pipeline for breast cancer PDTX data on BCaPE store as PSet objects on [PharmacoGx](https://bioconductor.org/packages/release/bioc/html/PharmacoGx.html) once results are confirmed
+   * Create and standardize a computational pipeline for breast cancer PDTX data on BCaPE and store as PSet objects on [PharmacoGx](https://bioconductor.org/packages/release/bioc/html/PharmacoGx.html) once results are confirmed
+   * The types of data available are:
      * SNV and indel by whole-exome sequencing (WES) `COMPLETE`
      * RNA expression by microarray `IN PROGRESS`
      * Copy number variation by shallow whole-genome sequencing (sWGS) `UPCOMING`

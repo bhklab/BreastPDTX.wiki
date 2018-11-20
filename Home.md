@@ -163,7 +163,7 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
     Status update:
     We are in the process of identifying the causes of major discrepancies found between the pipelines for indels
 
-**9. Save as PSet object**
+**9. Save as PSet object** (`COMING SOON`)
 
 &nbsp;&nbsp;&nbsp;&nbsp;`code.R`
 

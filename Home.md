@@ -5,7 +5,7 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
    * [Dataset](https://www.ebi.ac.uk/ega/datasets/EGAD00001002685)
 
 ## 1. Objectives
-   * Create, standardize, and automate a computational pipeline for breast cancer PDTX data (authors' scripts available on [BCaPE](https://figshare.com/articles/Bruna_et_al_A_biobank_of_breast_cancer_explants_with_preserved_intra-tumor_heterogeneity_to_screen_anticancer_compounds_Cell_2016/2069274)) and store as PSet objects on [PharmacoGx](https://bioconductor.org/packages/release/bioc/html/PharmacoGx.html) once results are confirmed
+   * Create, standardize, and automate a computational pipeline for breast cancer PDTX data ("BCaPE") (authors' scripts available on [Figshare](https://figshare.com/articles/Bruna_et_al_A_biobank_of_breast_cancer_explants_with_preserved_intra-tumor_heterogeneity_to_screen_anticancer_compounds_Cell_2016/2069274)) and store as PSet objects on [PharmacoGx](https://bioconductor.org/packages/release/bioc/html/PharmacoGx.html) once results are confirmed
    * The types of data available are:
      * SNV and indel by whole-exome sequencing (WES) `COMPLETE`
      * RNA expression by microarray `IN PROGRESS`
@@ -50,7 +50,7 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 
      * 0: Number of days of culture
 
-     * Any R, R1 in the name indicates a replicate; however, from sample nomenclature alone there is no way to differentiate between biological and technical replicates; this information is available in the sample sheet used for expression data, available on Figshare (inside `SCRIPTS_ExpressionPipeline`) as well as [here](https://github.com/bhklab/BreastPDTX/blob/master/ExpressionFullSampleSheet.csv)
+     * Any R, R1 in the name indicates a replicate; however, from sample nomenclature alone there is no way to differentiate between biological and technical replicates; this information is available in the sample sheet used for expression data, available on [Figshare](https://figshare.com/articles/Bruna_et_al_A_biobank_of_breast_cancer_explants_with_preserved_intra-tumor_heterogeneity_to_screen_anticancer_compounds_Cell_2016/2069274) (inside `SCRIPTS_ExpressionPipeline`) as well as [here](https://github.com/bhklab/BreastPDTX/blob/master/ExpressionFullSampleSheet.csv)
 
    * For example, `STG139M-X5R1C7` means `patient STG139M, passage 7 of cells derived from the 5th passage of the PDTX (and presumably 1st replicate - waiting on authors' confirmation)`
 

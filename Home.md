@@ -38,6 +38,8 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 <br><br>
 
 ## 3. Sample Nomenclature and Organization
+   * As with most PDTX studies, data were collected from breast cancer patients' tumor and adjacent normal tissue, from which PDTXs and subsequently PDTCs were derived. This forms the rationale behind the naming of individual sample IDs
+
    * Each sample ID contains 2 fields: a `PATIENT` field and a `TYPE` field; the two fields are separated by a dash (`-`), so a sample ID looks like `PATIENT-TYPE`
 
    * As quoted from the manuscript, the general structure of `TYPE` follows the format `A0C0`, where

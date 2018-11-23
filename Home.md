@@ -59,17 +59,22 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
    * See the summary [here](https://github.com/bhklab/BreastPDTX/blob/master/PDTX_structure.xlsx). You will find information on each sample's model, type, and PDTX/PDTC passage. You can also generate this file yourself by running [`PDTX_structure.R`](https://github.com/bhklab/BreastPDTX/blob/master/PDTX_structure.R)
 <br><br>
 
-## 4. Computational Pipeline
+## 4. Computational Pipelines
+   * There are 5 pipelines in total, each of which takes care of one of the aforementioned data types:
+     1. SNV and Indel Discovery
+     2. Normalize RNA Expression
+     3. Copy Number Analysis
+     4. RRBS Methylation
+     5. Drug Screening
+   * It is recommended that you read through each section in its entirety before implementing the pipeline
 
 ### 1. SNV and Indel Discovery
 
-   * It is recommended that you read through this entire section before implementing the pipeline
+   * [**OVERALL WORKFLOW**](https://drive.google.com/file/d/1hby8VSfkaM44ielOZ63gv13aFkidw0Gh/view?usp=sharing)
 
-     * [**OVERALL WORKFLOW**](https://drive.google.com/file/d/1hby8VSfkaM44ielOZ63gv13aFkidw0Gh/view?usp=sharing)
+   * First, create the [required directories and files](https://docs.google.com/document/d/10bqm2DxDDBjVQTBH6X9WLTzd67f-kVW5xb9jNoQK0nI/edit?usp=sharing). The pipeline steps are to be run in series afterwards
 
-     * First, create the [required directories and files](https://docs.google.com/document/d/10bqm2DxDDBjVQTBH6X9WLTzd67f-kVW5xb9jNoQK0nI/edit?usp=sharing). The pipeline steps are to be run in series afterwards
-
-     * Please refer to this [spreadsheet](https://github.com/bhklab/BreastPDTX/blob/master/file_stats.xlsx) summarizing the total number of files after each step to verify that the correct files are processed
+   * Please refer to this [spreadsheet](https://github.com/bhklab/BreastPDTX/blob/master/file_stats.xlsx) summarizing the total number of files after each step to verify that the correct files are processed
 
 **1. Evaluate sequencing coverage depth**
 
@@ -174,4 +179,11 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
    * Contents (compressed VCF files of individual samples) of SNP and INDEL directories readily stored as PSet objects on PharmacoGx
 <br><br>
 
-### 2. RNA Expression
+### 2. Normalize RNA Expression
+   * Raw RNA expression was measured with Illumina HumanHT-12 microarrays. The analysis was done according to the `beadarray`R package best practices. This is Illumina's own package designed specifically for microarray data like these. [Here](https://www.bioconductor.org/packages/devel/data/experiment/vignettes/BeadArrayUseCases/inst/doc/BeadArrayUseCases.pdf) is a brief tutorial to get start with the package; you will also find some of the said best practices. Please also take a look [here](https://bioconductor.org/packages/devel/bioc/manuals/beadarray/man/beadarray.pdf) if you would like to see the `beadarray` documentation in full
+   * Compared to mutation data, normalization of RNA expression is more straightforward. I will start with a list of required metadata files and the formats of file names and file contents. You can also take a look for yourself using the test data provided in the `beadarrayUseCases` package, but hopefully by giving you an overview of this information I can save you the legwork
+   * I strongly recommend that you download the data to your local machine instead of working on the cluster for the expression pipeline, as you will need to use RStudio to create plots and save them to PDF files, and it is much more efficient to view these plots on your local machine than through the terminal. For this dataset, all of the expression raw data files are around 30 megabytes in size, so downloading the data should not pose an issue. We typically use an SFTP client (_eg_. Cyberduck) to drag-and-drop files
+<br><br>
+
+**1. Required files and their formats**
+**2. R packages used**

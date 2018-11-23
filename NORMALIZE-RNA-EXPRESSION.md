@@ -5,8 +5,18 @@
 <br><br>
 
 ### Materials and Methods
-**1. Required files and their formats**
+**Required files**
+   * **RNA expression by Illumina HumanHT-12 microarrays, _N_=153**
+   * **Raw TXT files from EGA:** `/mnt/work1/users/bhklab/Data/PDXT_data_RNA_expression`; downloaded to local machine
+   * **Scanner metrics**, available on [Figshare](https://figshare.com/articles/Bruna_et_al_A_biobank_of_breast_cancer_explants_with_preserved_intra-tumor_heterogeneity_to_screen_anticancer_compounds_Cell_2016/2069274) (under `SCRIPTS_ExpressionPipeline`)
+   * **Sample sheet**, available on [Figshare](https://figshare.com/articles/Bruna_et_al_A_biobank_of_breast_cancer_explants_with_preserved_intra-tumor_heterogeneity_to_screen_anticancer_compounds_Cell_2016/2069274) (under `SCRIPTS_ExpressionPipeline`, `ExpressionFullSampleSheet.csv`)
 
+**File formats**
+   * **TXT files:** These are the raw expression data generated from the microarray experiments
+     * The name of each text file begins with an underscore (`_`), followed by a `SentrixID`, another underscore(`_`), and lastly a `SentrixPosition`, where `SentrixID` is a 10-digit number assigned to a beadchip, and `SentrixPosition` is a single letter ranging from A to L denoting one of the 12 arrays found on the beadchip. So the full file name looks like `_SentrixID_SentrixPosition` (_eg_. `_3999305070_A` array `A` of beadchip `3999305070`)
+     * 
+     * Each TXT file maps exactly to 1 sample
+     
 
 **2. R packages used**
 <br><br>

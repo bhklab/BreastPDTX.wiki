@@ -2,7 +2,7 @@
 
 Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved intra-tumor heterogeneity to screen anticancer compounds. _Cell._ **167**(1):260-274.
    * [Manuscript](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5037319/)
-   * [Dataset](https://www.ebi.ac.uk/ega/datasets/EGAD00001002685)
+   * [Dataset](https://www.ebi.ac.uk/ega/studies/EGAS00001001913)
 
 ## 1. Objectives
    * Create, standardize, and automate a computational pipeline for breast cancer PDTX data ("BCaPE") (authors' scripts available on [Figshare](https://figshare.com/articles/Bruna_et_al_A_biobank_of_breast_cancer_explants_with_preserved_intra-tumor_heterogeneity_to_screen_anticancer_compounds_Cell_2016/2069274)) and store as PSet objects on [PharmacoGx](https://bioconductor.org/packages/release/bioc/html/PharmacoGx.html) once results are confirmed

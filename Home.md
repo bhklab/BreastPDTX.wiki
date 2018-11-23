@@ -48,4 +48,4 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
      * Copy Number Analysis `COMING SOON`
      * RRBS Methylation `COMING SOON`
      * Drug Screening `COMING SOON`
-   * It does not matter which pipeline is run first as they are all independent of one another, but it is recommended that you read through each section in its entirety before implementing the pipeline
+   * It does not matter which pipeline you run first as they are all independent of one another, but it is recommended that you read through each section in its entirety before implementing the pipeline

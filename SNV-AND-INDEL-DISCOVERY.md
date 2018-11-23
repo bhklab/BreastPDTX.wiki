@@ -26,6 +26,7 @@
      * VCFTools, v0.1.12
      * **IMPORTANT:** If a tool version is not specified with "and above," it is suggested that you stick to the listed versions only, as the later ones have not yet been tested
 
+### Step-by-Step Pipeline
 **1. Evaluate sequencing coverage depth**
 
 &nbsp;&nbsp;&nbsp;&nbsp;[`coverage.sh`](https://github.com/bhklab/BreastPDTX/blob/master/1_SNV_and_Indel_Discovery/coverage.sh)

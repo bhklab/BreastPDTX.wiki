@@ -6,6 +6,26 @@
 
    * Please refer to this [spreadsheet](https://github.com/bhklab/BreastPDTX/blob/master/1_SNV_and_Indel_Discovery/file_stats.xlsx) summarizing the total number of files after each step to verify that the correct files are processed
 
+**Materials and Methods**
+   * **Primary and metastatic tumor WES with matched normals, _N_=19**
+   * **Raw BAM files from EGA:** `/mnt/work1/users/bhklab/Data/Breast_Cancer_PDTX`
+   * **Reference genome:** `/mnt/work1/users/bhklab/Users/jenny/BREAST_CANCER_PDTX_REFERENCE_GENOME/BREAST_CANCER_PDTX.fa`
+     * Concatenation of UCSC [hg19](http://hgdownload.cse.ucsc.edu/goldenPath/hg19/chromosomes/) and [mm10](http://hgdownload.cse.ucsc.edu/goldenPath/mm10/chromosomes/) reference genomes, as per [Callari _et al._ (2018)](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4414-y)
+   * **Intervals:** `/mnt/work1/users/bhklab/Users/jenny/INTERVALS/autox.bed`
+     *  Subset of [Nextera Rapid Capture Exome Unique Intervals File](https://support.illumina.com/downloads/nextera_rapid_capture_exome_unique_intervals_file.html) containing autosomes and chromosome X
+     * WES platform as stated in manuscript; target intervals as per [original pipeline](https://figshare.com/articles/Bruna_et_al_A_biobank_of_breast_cancer_explants_with_preserved_intra-tumor_heterogeneity_to_screen_anticancer_compounds_Cell_2016/2069274) (under `SCRIPTS_SNVsPipeline`, `annotateVariants.R`)
+
+   * **Tools**
+     * Bash, v4.1.2(1)-release
+     * BEDTools, v2.23.0
+     * Genome Analysis Toolkit, v3.6 and above
+     * Oncotator, v1.5.3.0 and above
+     * R, v3.2.2
+     * Tabix, v0.2.6
+     * [VCF_Parser](https://github.com/moonso/vcf_parser)
+     * VCFTools, v0.1.12
+     * **IMPORTANT:** If a tool version is not specified with "and above," it is suggested that you stick to the listed versions only, as the later ones have not yet been tested
+
 **1. Evaluate sequencing coverage depth**
 
 &nbsp;&nbsp;&nbsp;&nbsp;[`coverage.sh`](https://github.com/bhklab/BreastPDTX/blob/master/1_SNV_and_Indel_Discovery/coverage.sh)

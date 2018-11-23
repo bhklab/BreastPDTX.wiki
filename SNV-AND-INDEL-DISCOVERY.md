@@ -1,4 +1,4 @@
-### 1. SNV and Indel Discovery
+### SNV and Indel Discovery
 
    * [**OVERALL WORKFLOW**](https://drive.google.com/file/d/1hby8VSfkaM44ielOZ63gv13aFkidw0Gh/view?usp=sharing)
 

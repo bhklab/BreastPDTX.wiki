@@ -5,7 +5,7 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
    * [Dataset](https://www.ebi.ac.uk/ega/studies/EGAS00001001913)
 
 ## 1. Objectives
-   * Create, standardize, and automate a computational pipeline for breast cancer PDTX data ("BCaPE") (authors' scripts available on [Figshare](https://figshare.com/articles/Bruna_et_al_A_biobank_of_breast_cancer_explants_with_preserved_intra-tumor_heterogeneity_to_screen_anticancer_compounds_Cell_2016/2069274)) and store as PSet objects on [PharmacoGx](https://bioconductor.org/packages/release/bioc/html/PharmacoGx.html) once results are confirmed
+   * Create, standardize, and automate a computational pipeline for breast cancer PDTX data ("BCaPE"; authors' scripts available on [Figshare](https://figshare.com/articles/Bruna_et_al_A_biobank_of_breast_cancer_explants_with_preserved_intra-tumor_heterogeneity_to_screen_anticancer_compounds_Cell_2016/2069274)) and store as PSet objects on [PharmacoGx](https://bioconductor.org/packages/release/bioc/html/PharmacoGx.html) once results are confirmed
    * The types of data available are:
      * SNV and indel by whole-exome sequencing (WES) `COMPLETE`
      * RNA expression by microarray `IN PROGRESS`

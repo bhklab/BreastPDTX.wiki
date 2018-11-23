@@ -17,6 +17,7 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 <br><br>
 
 ## 2. Materials and Methods
+### 1. SNV and Indel Discovery
    * **Primary and metastatic tumor WES with matched normals, _N_=19**
    * **Raw BAM files from EGA:** `/mnt/work1/users/bhklab/Data/Breast_Cancer_PDTX`
    * **Reference genome:** `/mnt/work1/users/bhklab/Users/jenny/BREAST_CANCER_PDTX_REFERENCE_GENOME/BREAST_CANCER_PDTX.fa`
@@ -35,7 +36,8 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
      * [VCF_Parser](https://github.com/moonso/vcf_parser)
      * VCFTools, v0.1.12
      * **IMPORTANT:** If a tool version is not specified with "and above," it is suggested that you stick to the listed versions only, as the later ones have not yet been tested
-<br><br>
+
+### 2. Normalize RNA Expression
 
 ## 3. Sample Nomenclature and Organization
    * As with most PDTX studies, data were collected from breast cancer patients' tumor and adjacent normal tissue, from which PDTXs and subsequently PDTCs were derived. This forms the rationale behind the naming of individual sample IDs

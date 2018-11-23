@@ -5,6 +5,7 @@
    * First, create the [required directories and files](https://docs.google.com/document/d/10bqm2DxDDBjVQTBH6X9WLTzd67f-kVW5xb9jNoQK0nI/edit?usp=sharing). The pipeline steps are to be run in series afterwards
 
    * Please refer to this [spreadsheet](https://github.com/bhklab/BreastPDTX/blob/master/1_SNV_and_Indel_Discovery/file_stats.xlsx) summarizing the total number of files after each step to verify that the correct files are processed
+<br><br>
 
 ### Materials and Methods
    * **Primary and metastatic tumor WES with matched normals, _N_=19**
@@ -25,6 +26,7 @@
      * [VCF_Parser](https://github.com/moonso/vcf_parser)
      * VCFTools, v0.1.12
      * **IMPORTANT:** If a tool version is not specified with "and above," it is suggested that you stick to the listed versions only, as the later ones have not yet been tested
+<br><br>
 
 ### Step-by-Step Pipeline
 **1. Evaluate sequencing coverage depth**

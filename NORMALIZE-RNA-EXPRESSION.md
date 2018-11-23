@@ -11,4 +11,5 @@
 
 **3. Quality control**
    * We begin the pipeline with quality control by calculating and plotting the signal-to-noise P95/P05 ratio across all the array files using the scanner metrics provided by the authors. You can see the plots here and the summary data frame here
-   * As per `beadarray` best practices, samples with P95/P05 of less than 10 are not included in downstream analysis. The sample sheet the authors provide contains their filtering criteria, however, we like to stick to gold standards and run the QC ourselves. Here is a comparison between ours and the authors' pipeline regarding which arrays to analyze and which ones not to
+   * As per `beadarray` best practices, samples with P95/P05 of less than 10 are not included in downstream analysis. The sample sheet the authors provide contains their filtering criteria, however, we like to stick to gold standards and run the QC ourselves
+     * Here is a comparison between ours and the authors' pipeline regarding which arrays to analyze and which ones not to

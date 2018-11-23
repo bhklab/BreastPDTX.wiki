@@ -4,11 +4,13 @@
    * I strongly recommend that you download the data to your local machine instead of working on the cluster for the expression pipeline, as you will need to use RStudio to create plots and save them to PDF files, and it is much more efficient to view these plots on an interface than through the terminal. For this dataset, all 153 of the expression raw data files are around 30 megabytes in size, so downloading the data should not pose an issue. We typically use an SFTP client (_eg_. Cyberduck) to drag-and-drop files
 <br><br>
 
+### Materials and Methods
 **1. Required files and their formats**
 
 
 **2. R packages used**
 
+### Step-by-Step Pipeline
 **3. Quality control**
    * We begin the pipeline with quality control by calculating and plotting the signal-to-noise P95/P05 ratio across all the array files using the scanner metrics provided by the authors. You can see the plots [here](https://github.com/bhklab/BreastPDTX/blob/master/2_Normalize_RNA_Expression/SignaltoNoise.pdf)
    * As per `beadarray` best practices, samples with P95/P05 of less than 10 are not included in downstream analysis. The sample sheet the authors provide contains their filtering criteria, however, we like to stick to gold standards and run the QC ourselves

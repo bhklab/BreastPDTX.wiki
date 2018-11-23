@@ -18,6 +18,7 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 
 ## 2. Materials and Methods
    * For a full list of materials and methods, please take a look at the individual pipelines. You can locate them on the sidebar to the right of this page
+<br><br>
 
 ## 3. Sample Nomenclature and Organization
    * As with most PDTX studies, data were collected from breast cancer patients' tumor and adjacent normal tissue, from which PDTXs and subsequently PDTCs were derived. This forms the rationale behind the naming of individual sample IDs

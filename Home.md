@@ -86,7 +86,7 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 
    * If the depth of a sample is less than 20X, it is highlighted in red. For these samples, a manual check was performed to see whether they have replicates that are larger than 20X and they are documented as such
    * Samples whose depth is greater than 20X are highlighted in green
-   * Additionally, for models whose normal sample has a below 20X depth and without replicates (_ie_. `STG143` and `VHIO093`), they are treated as tumor-only models and__ are not included in SNV analysis, even if the tumor and PDTX samples pass the depth filter
+   * Additionally, for models whose normal sample has a below 20X depth and without replicates (_ie_. `STG143` and `VHIO093`), they are treated as tumor-only models and are not included in SNV analysis, even if the tumor and PDTX samples pass the depth filter
 
 
 

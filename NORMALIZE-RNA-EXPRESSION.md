@@ -1,0 +1,14 @@
+### Normalize RNA Expression
+   * Raw RNA expression was measured with Illumina HumanHT-12 microarrays. The analysis was done according to the `beadarray`R package best practices. This is Illumina's own package designed specifically for microarray data like these. [Here](https://www.bioconductor.org/packages/devel/data/experiment/vignettes/BeadArrayUseCases/inst/doc/BeadArrayUseCases.pdf) is a brief tutorial to get started with the package; you will also find some of the said best practices in this guide. Please also take a look [here](https://bioconductor.org/packages/devel/bioc/manuals/beadarray/man/beadarray.pdf) if you would like to see the `beadarray` documentation in full
+   * Compared to mutation data, normalization of RNA expression is more straightforward. I will start with a list of required metadata files and the formats of file names and contents. You can also take a look for yourself using the test data provided in the `beadarrayUseCases` package (following the first 6 pages of the [guide](https://www.bioconductor.org/packages/devel/data/experiment/vignettes/BeadArrayUseCases/inst/doc/BeadArrayUseCases.pdf) will suffice), but hopefully by giving you an overview of this information I can save you the legwork
+   * I strongly recommend that you download the data to your local machine instead of working on the cluster for the expression pipeline, as you will need to use RStudio to create plots and save them to PDF files, and it is much more efficient to view these plots on an interface than through the terminal. For this dataset, all 153 of the expression raw data files are around 30 megabytes in size, so downloading the data should not pose an issue. We typically use an SFTP client (_eg_. Cyberduck) to drag-and-drop files
+<br><br>
+
+**1. Required files and their formats**
+
+
+**2. R packages used**
+
+**3. Quality control**
+   * We begin the pipeline with quality control by calculating and plotting the signal-to-noise P95/P05 ratio across all the array files using the scanner metrics provided by the authors. You can see the plots here and the summary data frame here
+   * As per `beadarray` best practices, samples with P95/P05 of less than 10 are not included in downstream analysis. The sample sheet the authors provide contains their filtering criteria, however, we like to stick to gold standards and run the QC ourselves. Here is a comparison between ours and the authors' pipeline regarding which arrays to analyze and which ones not to

@@ -1,4 +1,4 @@
-### SNV and Indel Discovery
+## SNV and Indel Discovery
 
    * [**OVERALL WORKFLOW**](https://drive.google.com/file/d/1hby8VSfkaM44ielOZ63gv13aFkidw0Gh/view?usp=sharing)
 
@@ -6,7 +6,7 @@
 
    * Please refer to this [spreadsheet](https://github.com/bhklab/BreastPDTX/blob/master/1_SNV_and_Indel_Discovery/file_stats.xlsx) summarizing the total number of files after each step to verify that the correct files are processed
 
-**Materials and Methods**
+### Materials and Methods
    * **Primary and metastatic tumor WES with matched normals, _N_=19**
    * **Raw BAM files from EGA:** `/mnt/work1/users/bhklab/Data/Breast_Cancer_PDTX`
    * **Reference genome:** `/mnt/work1/users/bhklab/Users/jenny/BREAST_CANCER_PDTX_REFERENCE_GENOME/BREAST_CANCER_PDTX.fa`

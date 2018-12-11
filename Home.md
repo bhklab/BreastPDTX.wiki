@@ -35,11 +35,11 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
 
      * 0: Number of days of culture
 
-     * Any R, R1 in the name indicates a replicate; however, from sample nomenclature alone there is no way to differentiate between biological and technical replicates; this information is available in the sample sheet used for expression data, available on [Figshare](https://figshare.com/articles/Bruna_et_al_A_biobank_of_breast_cancer_explants_with_preserved_intra-tumor_heterogeneity_to_screen_anticancer_compounds_Cell_2016/2069274) (inside `SCRIPTS_ExpressionPipeline`) as well as [here](https://github.com/bhklab/BreastPDTX/blob/master/2_Normalize_RNA_Expression/ExpressionFullSampleSheet.csv)
+     * Any R, R1 in the name indicates a replicate; however, from sample nomenclature alone there is no way to differentiate between biological and technical replicates; this information is available in the sample sheet used for expression data, available on [Figshare](https://figshare.com/articles/Bruna_et_al_A_biobank_of_breast_cancer_explants_with_preserved_intra-tumor_heterogeneity_to_screen_anticancer_compounds_Cell_2016/2069274) (inside `SCRIPTS_ExpressionPipeline`) as well as [here](https://github.com/bhklab/BreastPDTX/blob/master/data/ExpressionFullSampleSheet.csv)
 
    * For example, `STG139M-X5R1C7` means `patient STG139M, passage 7 of cells derived from the 5th passage of the PDTX (and presumably 1st replicate - waiting on authors' confirmation)`
 
-   * See the summary [here](https://github.com/bhklab/BreastPDTX/blob/master/PDTX_structure.xlsx). You will find information on each sample's model, type, and PDTX/PDTC passage. You can also generate this file yourself by running [`PDTX_structure.R`](https://github.com/bhklab/BreastPDTX/blob/master/PDTX_structure.R)
+   * See the summary [here](https://github.com/bhklab/BreastPDTX/blob/master/data/results/PDTX_structure.xlsx). You will find information on each sample's model, type, and PDTX/PDTC passage. You can also generate this file yourself by running [`PDTX_structure.R`](https://github.com/bhklab/BreastPDTX/blob/master/source/PDTX_structure.R)
 <br><br>
 
 ## 4. Computational Pipelines

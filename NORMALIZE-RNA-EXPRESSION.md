@@ -27,3 +27,8 @@
      * [Here](https://github.com/bhklab/BreastPDTX/blob/master/data/results/normalize_RNA_expression/high_quality_arrays.csv) is the list of high-quality arrays that we will end up keeping. You can also see a [comparison](https://github.com/bhklab/BreastPDTX/blob/master/data/results/normalize_RNA_expression/QC_compare.csv) between ours and the authors' pipeline regarding which arrays to analyze and which ones not to
 
 &nbsp;&nbsp;&nbsp;&nbsp;[`normalize_expression_QC.R`](https://github.com/bhklab/BreastPDTX/blob/master/source/normalize_RNA_expression/normalize_expression_QC.R)
+<br><br>
+
+**2. Read raw counts**
+   * Follows the standard commands in the `beadarray` package
+    STATUS UPDATE: For some reason the package is not recognizing the directories where I store the raw expression data. At this stage I suspect it is because the files are organized differently compared to the best practice examples. I will write a code to reorganize them (coming soon) and see if the problem persists.

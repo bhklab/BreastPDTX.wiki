@@ -22,8 +22,8 @@
 <br><br>
 ### Step-by-Step Pipeline
 **1. Quality control**
-   * We begin the pipeline with quality control by plotting the signal-to-noise P95/P05 ratio across all the array files using the scanner metrics provided by the authors. You can see the plots [here](https://github.com/bhklab/BreastPDTX/blob/master/2_Normalize_RNA_Expression/SignaltoNoise.pdf)
+   * We begin the pipeline with quality control by plotting the signal-to-noise P95/P05 ratio across all the array files using the scanner metrics provided by the authors. You can see the plots [here](https://github.com/bhklab/BreastPDTX/blob/master/data/results/normalize_RNA_expression/SignaltoNoise.pdf)
    * As per `beadarray` best practices, samples with P95/P05 of less than 10 are not included in downstream analysis. The sample sheet the authors provide contains their filtering criteria, however, we like to stick to gold standards and run the QC ourselves
-     * [Here](https://github.com/bhklab/BreastPDTX/blob/master/2_Normalize_RNA_Expression/high_quality_arrays.csv) is the list of high-quality arrays that we will end up keeping. You can also see a [comparison](https://github.com/bhklab/BreastPDTX/blob/master/2_Normalize_RNA_Expression/QC_compare.csv) between ours and the authors' pipeline regarding which arrays to analyze and which ones not to
+     * [Here](https://github.com/bhklab/BreastPDTX/blob/master/data/results/normalize_RNA_expression/high_quality_arrays.csv) is the list of high-quality arrays that we will end up keeping. You can also see a [comparison](https://github.com/bhklab/BreastPDTX/blob/master/data/results/normalize_RNA_expression/QC_compare.csv) between ours and the authors' pipeline regarding which arrays to analyze and which ones not to
 
-&nbsp;&nbsp;&nbsp;&nbsp;[`normalize_expression_QC.R`](https://github.com/bhklab/BreastPDTX/blob/master/2_Normalize_RNA_Expression/normalize_expression_QC.R)
+&nbsp;&nbsp;&nbsp;&nbsp;[`normalize_expression_QC.R`](https://github.com/bhklab/BreastPDTX/blob/master/source/normalize_RNA_expression/normalize_expression_QC.R)

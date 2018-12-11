@@ -32,6 +32,6 @@
 **2. Read raw counts**
    * Follows the standard commands in the `beadarray` package
 
-    STATUS UPDATE:
+    Status update (12/11/18):
 
     For some reason the package is not recognizing the directories where I store the raw expression data. At this stage I suspect it is because the files are organized differently compared to the best practice examples. I will write a code to reorganize them (coming soon) and see if the problem persists.

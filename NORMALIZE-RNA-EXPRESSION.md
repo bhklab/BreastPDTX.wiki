@@ -21,6 +21,7 @@
    * `library(beadarray)`
    * `library(limma)`
    * `library(illuminaHumanv4.db)`
+     * The examples in the BeadArrayUseCases [guide] (https://www.bioconductor.org/packages/devel/data/experiment/vignettes/BeadArrayUseCases/inst/doc/BeadArrayUseCases.pdf) use Humanv2; however, the authors of this study used Humanv4. So we stick with the authors' conventions on this one
 <br><br>
 ### Step-by-Step Pipeline
 **1. Quality control**

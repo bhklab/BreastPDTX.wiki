@@ -18,6 +18,10 @@
      
 
 **2. R packages used**
+   * `library(dplyr)`
+   * `library(beadarray)`
+   * `library(limma)`
+   * `library(illuminaHumanv4.db)`
 <br><br>
 ### Step-by-Step Pipeline
 **1. Quality control**
@@ -25,7 +29,7 @@
    * As per `beadarray` best practices, samples with P95/P05 of less than 10 are not included in downstream analysis. The sample sheet the authors provide contains their filtering criteria, however, we like to stick to gold standards and run the QC ourselves
      * [Here](https://github.com/bhklab/BreastPDTX/blob/master/data/results/normalize_RNA_expression/high_quality_arrays.csv) is the list of high-quality arrays that we will end up keeping. You can also see a [comparison](https://github.com/bhklab/BreastPDTX/blob/master/data/results/normalize_RNA_expression/QC_compare.csv) between ours and the authors' pipeline regarding which arrays to analyze and which ones not to
 
-&nbsp;&nbsp;&nbsp;&nbsp;[`normalize_expression_QC.R`](https://github.com/bhklab/BreastPDTX/blob/master/source/normalize_RNA_expression/normalize_expression_QC.R)
+&nbsp;&nbsp;&nbsp;&nbsp;[`QC.R`](https://github.com/bhklab/BreastPDTX/blob/master/source/normalize_RNA_expression/QC.R)
 <br><br>
 
 **2. Read raw counts**

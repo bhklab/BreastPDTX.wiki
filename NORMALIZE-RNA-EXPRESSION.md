@@ -29,11 +29,14 @@
    * As per `beadarray` best practices, samples with P95/P05 of less than 10 are not included in downstream analysis. The sample sheet the authors provide contains their filtering criteria, however, we like to stick to gold standards and run the QC ourselves
      * [Here](https://github.com/bhklab/BreastPDTX/blob/master/data/results/normalize_RNA_expression/high_quality_arrays.csv) is the list of high-quality arrays that we will end up keeping. You can also see a [comparison](https://github.com/bhklab/BreastPDTX/blob/master/data/results/normalize_RNA_expression/QC_compare.csv) between ours and the authors' pipeline regarding which arrays to analyze and which ones not to
 
+&nbsp;&nbsp;&nbsp;&nbsp;[`arrays_to_include`](https://github.com/bhklab/BreastPDTX/blob/master/source/normalize_RNA_expression/arrays_to_include.R)
+
+**2. Read raw counts and QC**
+   * Make sure you have downloaded everything from the Required Files section
+   * When we first grab the expression TXT files from the remote server, all of these raw data files would just go to one directory. However, for the `beadarray` functions to work, we must organize the directory into sub-directories. The basic format is that each beadchip will have its own sub-directory, and inside each of these sub-directories there is one scanner metrics file corresponding to the same beadchip. Which is to say, suppose we download all the raw files to our local machine and put it in a directory called `\expression`, we will need to sort `\expression\_3999305070_A.txt` through `expression\_3999305070_L.txt`, along with `\ScannerMetrics\3999305070\metrics.txt` would all be in a directory named `\expression\3999305070`. On top of this, we will also need the `ExpressionFullSampleSheet.csv`, which by convention is renamed to `\expression\sampleSheet.csv`. These organization steps can be done in a single shell script
+
+&nbsp;&nbsp;&nbsp;&nbsp;[`exp.sh`](https://github.com/bhklab/BreastPDTX/blob/master/source/normalize_RNA_expression/exp.sh)
+   * Following the standard commands in the `beadarray` package, use the `readIllumina` function to read the raw expression files into R
+   * It is customary to generate a plot of [control probes](https://github.com/bhklab/BreastPDTX/blob/master/data/results/normalize_RNA_expression/control_probes.pdf), as well as to remove spatial artifacts using the `beadarray` function `BASH()` (literature [here](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2639304/); not to be confused with a bash shell script). This is the most time-consuming step and takes about a whole day for this dataset. The results for both the before and after BASH call are found on Google Drive
+
 &nbsp;&nbsp;&nbsp;&nbsp;[`QC.R`](https://github.com/bhklab/BreastPDTX/blob/master/source/normalize_RNA_expression/QC.R)
-<br><br>
-
-**2. Read raw counts**
-   * Follows the standard commands in the `beadarray` package
-
-    Status update (12/11/18):
-    For some reason the package is not recognizing the directories where I store the raw expression data. At this stage I suspect it is because the files are organized differently compared to the best practice examples. I will write a code to reorganize them (coming soon) and see if the problem persists.

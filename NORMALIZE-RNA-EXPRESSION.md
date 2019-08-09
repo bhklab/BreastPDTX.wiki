@@ -53,7 +53,7 @@
    * [Here](https://github.com/bhklab/BreastPDTX/blob/master/data/results/normalize_RNA_expression/expressed_probes.pdf) is a plot of the proportion of probes expressed above the level of negative controls
    * [Here](https://github.com/bhklab/BreastPDTX/blob/master/data/results/normalize_RNA_expression/MDS_batch.pdf) is the MDS plot visualizing batch effects
 
-&nbsp;&nbsp;&nbsp;&nbsp;[`preprocess.R`](Proportion of probes expressed above the level of negative controls)
+&nbsp;&nbsp;&nbsp;&nbsp;[`preprocess.R`](https://github.com/bhklab/BreastPDTX/blob/master/source/normalize_RNA_expression/preprocess.R)
 
 **5. Normalize**
    * Take the log2 transformed intensities from step 2 and apply quantile normalization using the `normaliseIllumina(..., method="quantile")` function (maybe you could also try a Z instead of an S?). What you get is an `ExpressionSetIllumina` object, which has the structure of an `ExpressionSet`

@@ -46,7 +46,7 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
    * There are 5 pipelines in total, each of which takes care of one of the aforementioned data types:
      * [SNV and Indel Discovery](https://github.com/bhklab/BreastPDTX/wiki/SNV-AND-INDEL-DISCOVERY)
      * [Normalize RNA Expression](https://github.com/bhklab/BreastPDTX/wiki/NORMALIZE-RNA-EXPRESSION)
-     * Copy Number Analysis `COMING SOON`
+     * [Copy Number Analysis](https://github.com/bhklab/BreastPDTX/wiki/COPY-NUMBER-ANALYSIS)
      * RRBS Methylation `COMING SOON`
      * Drug Screening `COMING SOON`
    * It does not matter which pipeline you run first as they are all independent of one another, but it is recommended that you read through each section in its entirety before implementing the pipeline

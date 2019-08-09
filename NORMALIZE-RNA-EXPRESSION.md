@@ -14,10 +14,9 @@
 **File formats**
    * **TXT files:** These are the raw expression data generated from the microarray experiments
      * The name of each text file begins with an underscore (`_`), followed by a `SentrixID`, another underscore(`_`), and lastly a `SentrixPosition`, where `SentrixID` is a 10-digit number assigned to a beadchip, and `SentrixPosition` is a single letter ranging from A to L denoting one of the 12 arrays found on the beadchip. So the full file name looks like `_SentrixID_SentrixPosition` (_eg_. `_3999305070_A` corresponds to array `A` of beadchip `3999305070`)
-     * Each TXT file maps exactly to 1 sample
-     
+     * Each TXT file maps exactly to 1 sample   
 
-**2. R packages used**
+**R packages used**
    * `library(dplyr)`
    * `library(beadarray)`
    * `library(limma)`

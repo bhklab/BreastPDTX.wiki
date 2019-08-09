@@ -38,5 +38,24 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[`exp.sh`](https://github.com/bhklab/BreastPDTX/blob/master/source/normalize_RNA_expression/exp.sh)
    * Following the standard commands in the `beadarray` package, use the `readIllumina` function to read the raw expression files into R
    * It is customary to generate a plot of [control probes](https://github.com/bhklab/BreastPDTX/blob/master/data/results/normalize_RNA_expression/control_probes.pdf), as well as to remove spatial artifacts using the `beadarray` function `BASH()` (literature [here](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2639304/); not to be confused with a bash shell script). This is the most time-consuming step and takes about a whole day for this dataset. The results for both the before and after BASH call are found on Google Drive
-
+ 
 &nbsp;&nbsp;&nbsp;&nbsp;[`QC.R`](https://github.com/bhklab/BreastPDTX/blob/master/source/normalize_RNA_expression/QC.R)
+
+**3. Summarize intensity values and calculate detection levels**
+   * Take the values after the BASH call and log2 transform the raw intensities so that the new dataset ranges from 0 to 16. This is done using the `summarize()` function which automatically does the transformation. The log2 transformed intensities will be used to normalize RNA expression. [Here](https://github.com/bhklab/BreastPDTX/blob/master/data/results/normalize_RNA_expression/log2_intensity.pdf) is a boxplot of the log2 intensities of all the arrays. Note that most arrays should have a median log2 intensity of 5 or 6. If they fall below 4 you may have log2 transformed twice
+   * Also get _p_-values on how many of the beads were actually [detected](https://github.com/bhklab/BreastPDTX/blob/master/data/results/normalize_RNA_expression/detection_pval.Rda)
+
+&nbsp;&nbsp;&nbsp;&nbsp;[`summarize.R`](https://github.com/bhklab/BreastPDTX/blob/master/source/normalize_RNA_expression/summarize.R)
+
+**4. Preprocess and visualize batch effects**
+   * Use the `propexpr()` function
+   * [Here](https://github.com/bhklab/BreastPDTX/blob/master/data/results/normalize_RNA_expression/expressed_probes.pdf) is a plot of the proportion of probes expressed above the level of negative controls
+   * [Here](https://github.com/bhklab/BreastPDTX/blob/master/data/results/normalize_RNA_expression/MDS_batch.pdf) is the MDS plot visualizing batch effects
+
+&nbsp;&nbsp;&nbsp;&nbsp;[`preprocess.R`](Proportion of probes expressed above the level of negative controls)
+
+**5. Normalize**
+   * Take the log2 transformed intensities from step 2 and apply quantile normalization using the `normaliseIllumina(..., method="quantile")` function (maybe you could also try a Z instead of an S?). What you get is an `ExpressionSetIllumina` object, which has the structure of an `ExpressionSet`
+   * From here, annotate with gene symbols using `illuminaHumanv4()` and filter out the poor-quality reads
+
+&nbsp;&nbsp;&nbsp;&nbsp;[`normalize.R`](https://github.com/bhklab/BreastPDTX/blob/master/source/normalize_RNA_expression/normalize.R)

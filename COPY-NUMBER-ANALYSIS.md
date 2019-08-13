@@ -28,7 +28,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;[`mpileup.sh`](https://github.com/bhklab/BreastPDTX/blob/master/source/copy_number_analysis/mpileup.sh)
 
-** 2. Preliminary calls with varScan copyCaller**
+**2. Preliminary calls with varScan copyCaller**
 
 &nbsp;&nbsp;&nbsp;&nbsp;[`copyCaller.sh`](https://github.com/bhklab/BreastPDTX/blob/master/source/copy_number_analysis/copyCaller.sh)
 

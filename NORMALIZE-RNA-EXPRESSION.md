@@ -58,13 +58,13 @@
 **5. Normalize**
    * Take the log2 transformed intensities from step 2 and apply quantile normalization using the `normaliseIllumina(..., method="quantile")` function (maybe you could also try a Z instead of an S?). What you get is an `ExpressionSetIllumina` object, which has the structure of an `ExpressionSet`
    * From here, annotate with gene symbols using `illuminaHumanv4()` and filter out the poor-quality reads
-   * Results
+   * [Results](https://github.com/bhklab/BreastPDTX/blob/master/data/results/normalize_RNA_expression/after_normalization.Rda)
 
 &nbsp;&nbsp;&nbsp;&nbsp;[`normalize.R`](https://github.com/bhklab/BreastPDTX/blob/master/source/normalize_RNA_expression/normalize.R)
 
 **6. Create an `ExpressionSet` object**
   * Technically the result from step 5 is an `ExpressionSet` object, but the column names of the expression matrix show up as array names instead of sample names, while the row names are Illumina probe IDs where we want gene names. Thankfully, the sample names and gene names are available in the `pData` and `fData` of the output of the last step, respectively. The `pData` includes both an `ID` and a `SAMPLE_NAME`. What we want is the `ID` column if we want to compare against the paper. There are some overlaps between these columns; however, I've only come across the IDs and not the “sample names” in their literature… I suspect the `SAMPLE_NAME` was used in their previous publications that have since become their IDs
    * Unfortunately, there are no methods that act directly on the `ExpressionSetIllumina` to modify this object. Best to extract the necessary information and create an `ExpressionSet` from scratch ([guide](https://www.bioconductor.org/packages/release/bioc/vignettes/Biobase/inst/doc/ExpressionSetIntroduction.pdf))
-   * Results
+   * [Results](https://github.com/bhklab/BreastPDTX/blob/master/data/results/normalize_RNA_expression/final_eset.Rda)
 
 &nbsp;&nbsp;&nbsp;&nbsp;`create_eset.R`

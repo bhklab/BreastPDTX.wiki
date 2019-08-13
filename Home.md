@@ -47,6 +47,6 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
      * [SNV and Indel Discovery](https://github.com/bhklab/BreastPDTX/wiki/SNV-AND-INDEL-DISCOVERY)
      * [Normalize RNA Expression](https://github.com/bhklab/BreastPDTX/wiki/NORMALIZE-RNA-EXPRESSION)
      * [Copy Number Analysis](https://github.com/bhklab/BreastPDTX/wiki/COPY-NUMBER-ANALYSIS)
-     * [Methylation] `COMING SOON`
+     * [Methylation](https://github.com/bhklab/BreastPDTX/wiki/METHYLATION)
      * [Drug Sensitivity](https://github.com/bhklab/BreastPDTX/wiki/DRUG-SENSITIVITY)
    * It does not matter which pipeline you run first as they are all independent of one another, but it is recommended that you read through each section in its entirety before implementing the pipeline

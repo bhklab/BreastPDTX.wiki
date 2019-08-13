@@ -4,8 +4,8 @@
    * Drug sensitivity data is curated into a `PharmacoSet` object using the R package `PharmacoGx`. [Here](https://www.bioconductor.org/packages/release/bioc/vignettes/PharmacoGx/inst/doc/CreatingPharmacoSet.pdf) is a guide that walks through how this is done. The section relevant to this part of the study is on page 5: `2.6 sensitivity`
 
 ### Materials and Methods
-   * *Raw drug sensitivity values with individual intensity points:* [here](https://github.com/bhklab/BreastPDTX/blob/master/data/RawDataDrugsSingleAgents.csv)
-   * *R packages used*
+   * **Raw drug sensitivity values with individual intensity points:** [here](https://github.com/bhklab/BreastPDTX/blob/master/data/RawDataDrugsSingleAgents.csv)
+   * **R packages used**
      * `library(PharmacoGx)`
 
 ### Step-by-Step Pipeline

@@ -12,4 +12,5 @@
    * This is more of a results summary than a pipeline, because the [guide](https://www.bioconductor.org/packages/release/bioc/vignettes/PharmacoGx/inst/doc/CreatingPharmacoSet.pdf) to create a PSet object is quite straightforward. I just followed this to a T
 
    * [Results](https://github.com/bhklab/BreastPDTX/tree/master/data/results/sensitivity)
+   * [**FINAL PSET!!!**](https://github.com/bhklab/BreastPDTX/blob/master/data/results/sensitivity/BreastPDTX_PSet)
    * [Source code](https://github.com/bhklab/BreastPDTX/tree/master/source/sensitivity)

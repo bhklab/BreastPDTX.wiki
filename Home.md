@@ -48,5 +48,5 @@ Bruna, A. _et al._ (2016). A biobank of breast cancer explants with preserved in
      * [Normalize RNA Expression](https://github.com/bhklab/BreastPDTX/wiki/NORMALIZE-RNA-EXPRESSION)
      * [Copy Number Analysis](https://github.com/bhklab/BreastPDTX/wiki/COPY-NUMBER-ANALYSIS)
      * RRBS Methylation `COMING SOON`
-     * Drug Screening `COMING SOON`
+     * [Drug Sensitivity](https://github.com/bhklab/BreastPDTX/wiki/DRUG-SENSITIVITY)
    * It does not matter which pipeline you run first as they are all independent of one another, but it is recommended that you read through each section in its entirety before implementing the pipeline
